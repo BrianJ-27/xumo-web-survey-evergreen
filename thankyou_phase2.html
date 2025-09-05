@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Xumo TV</title>
+ </head>
+ <body>
+  <header>
+   <div class="img__logo--container">
+    <a href="#home">
+     <img class="img__logo" src="images/XumoTV_Logo.png" alt="XumoTV Home" />
+    </a>
+   </div>
+  </header>
+
+  <main>
+   <div class="feature__container feature__container-phase2">
+    <h1 class="title__primary">Thank you!</h1>
+    <p class="content content__feature max600 padlr50">Thanks for answering! Your feedback helps us make better recommendations to you. Head to our site to read more about what&apos;s free on Xumo TV.</p>
+    <button type="button" class="btn__primary">Go to site</button>
+    <div class="img__feature-container img__feature-container-phase2">
+     <form action="/">
+      <fieldset>
+       <legend class="title__secondary">Want to change your interests?</legend>
+
+       <div class="flex space-evenly vert-align-ctr">
+        <!---- Start: Category 1: Movies ---->
+        <div class="pos_relative">
+         <input type="checkbox" id="movies" name="category1" />
+         <label class="img__interest--container" for="movies">
+          <img class="img__icons" src="images/Movies.png" alt="movie director's cutboard" />
+          <span class="content__interest">Movies</span>
+         </label>
+         <div class="interest__overlay">
+          <img src="images/CheckMark.png" width="29" height="24" alt="checkmark" />
+          <p class="interest__links-overlay">Movies</p>
+         </div>
+        </div>
+        <!---- End: Category 1: Movies ---->
+
+        <!---- Start: Category 2: Sports ---->
+        <div class="pos_relative">
+         <input type="checkbox" id="sports" name="category2" />
+         <label class="img__interest--container" for="sports">
+          <img class="img__icons" src="images/Sports.png" alt="sports whistle" />
+          <span class="content__interest">Sports</span>
+         </label>
+         <div class="interest__overlay">
+          <img src="images/CheckMark.png" width="29" height="24" alt="checkmark" />
+          <p class="interest__links-overlay">Sports</p>
+         </div>
+        </div>
+        <!---- End: Category 2: Sports ---->
+
+        <!---- Start: Category 3: Kids ---->
+        <div class="pos_relative">
+         <input type="checkbox" id="kids" name="category3" />
+         <label class="img__interest--container" for="kids">
+          <img class="img__icons" src="images/Kids.png" alt="kids lego piece" />
+          <span class="content__interest">Kids</span>
+         </label>
+         <div class="interest__overlay">
+          <img src="images/CheckMark.png" width="29" height="24" alt="checkmark" />
+          <p class="interest__links-overlay">Kids</p>
+         </div>
+        </div>
+        <!---- End: Category 3: Kids ---->
+
+        <!---- Start: Category 4: Music ---->
+        <div class="pos_relative">
+         <input type="checkbox" id="music" name="category4" />
+         <label class="img__interest--container" for="music">
+          <img class="img__icons" src="images/Music.png" alt="music headphone" />
+          <span class="content__interest">Music</span>
+         </label>
+         <div class="interest__overlay">
+          <img src="images/CheckMark.png" width="29" height="24" alt="checkmark" />
+          <p class="interest__links-overlay">Music</p>
+         </div>
+        </div>
+        <!---- End: Category 4: Music ---->
+
+        <!---- Start: Category 5: News ---->
+        <div class="pos_relative">
+         <input type="checkbox" id="news" name="category5" />
+         <label class="img__interest--container" for="news">
+          <img class="img__icons" src="images/News.png" alt="newspaper" />
+          <span class="content__interest">News</span>
+         </label>
+         <div class="interest__overlay">
+          <img src="images/CheckMark.png" width="29" height="24" alt="checkmark" />
+          <p class="interest__links-overlay">News</p>
+         </div>
+        </div>
+        <!---- End: Category 5: News ---->
+
+        <!---- Start: Category 6: Free ---->
+        <div class="pos_relative">
+         <input type="checkbox" id="free" name="category6" />
+         <label class="img__interest--container" for="free">
+          <img class="img__icons" src="images/Free.png" alt="unlocked keylock" />
+          <span class="content__interest">Free</span>
+         </label>
+         <div class="interest__overlay">
+          <img src="images/CheckMark.png" width="29" height="24" alt="checkmark" />
+          <p class="interest__links-overlay">Free</p>
+         </div>
+        </div>
+        <!---- End: Category 6: Free ---->
+       </div>
+      </fieldset>
+      <button type="submit" class="btn__primary btn__transparent">Save preferences</button>
+     </form>
+    </div>
+   </div>
+  </main>
+
+  <footer>
+   <div class="footer__container">
+    <p class="content padb20">
+     Xumo TV respects your privacy. For a complete description of our privacy policy, click
+     <a class="link__privacy-policy" href="#here">here</a>
+     .
+    </p>
+
+    <address class="content">&#xa9; ${.now?string(‘yyyy’)} Xumo. All rights reserved.</address>
+
+    <p class="content">All trademarks are the property of their respective owners.</p>
+   </div>
+  </footer>
+  <script src="app.js"></script>
+ </body>
+</html>
